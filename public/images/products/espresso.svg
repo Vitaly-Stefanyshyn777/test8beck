@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0f12"/>
+      <stop offset="1" stop-color="#5a2a00"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="470" y="310" rx="90" ry="90" width="260" height="220" fill="#ffffff" opacity="0.10"/>
+    <path d="M520 360h160v120c0 40-30 70-80 70s-80-30-80-70V360z" fill="#3b1d0b" opacity="0.85"/>
+    <path d="M700 385c55 0 90 30 90 70s-35 70-90 70" fill="none" stroke="#ffffff" stroke-width="26" opacity="0.18"/>
+    <path d="M540 285c0-50 40-80 60-105 25-30 30-55 30-85" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.20"/>
+  </g>
+  <text x="72" y="140" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="56" fill="#fff" font-weight="800">A?@5A></text>
+  <text x="72" y="200" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="28" fill="#fff" opacity="0.9">0B53>@VO: 0?>W</text>
+  <text x="72" y="260" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="26" fill="#fff" opacity="0.82">5<>-7>1@065==O (15:5=4 static)</text>
+</svg>
